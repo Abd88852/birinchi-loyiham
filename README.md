@@ -1,0 +1,2 @@
+# birinchi-loyiham
+birinchi-loyiham
