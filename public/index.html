@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SAVEPOINT — Digital game keys, delivered in minutes</title>
+  <meta name="description" content="Buy digital game keys for PS5, Xbox Series, PC and Switch 2. GTA VI, Ghost of Yōtei, Resident Evil Requiem and more — delivered to your inbox." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff5a3c'/%3E%3Cpath d='M9 22V10h6a4 4 0 010 8h-2v4z' fill='%23141210'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="#" class="logo" aria-label="SAVEPOINT home">
+      <span class="logo-mark">S</span><span class="logo-word">SAVEPOINT</span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="cart-btn" id="cartOpen" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 002 1.6h7.7a2 2 0 002-1.5L21 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20.5" r="1.4" fill="currentColor"/><circle cx="17" cy="20.5" r="1.4" fill="currentColor"/></svg>
+      <span>Cart</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Now shipping · Day-one keys in stock</p>
+        <h1 class="hero-title">
+          <span class="line">Leonida</span>
+          <span class="line outline">is open.</span>
+        </h1>
+        <p class="hero-sub">Grand Theft Auto VI is here. Grab a digital key for PS5 or Xbox Series X|S and be cruising Vice City before your coffee goes cold.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-quick-add="gta6">Add GTA VI — <span data-price-for="gta6"></span></button>
+          <button class="btn btn-ghost" data-open="gta6">View editions</button>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Avg. delivery</dt><dd>3 min 41 s</dd></div>
+          <div><dt>Keys sent</dt><dd>218,904</dd></div>
+          <div><dt>Rating</dt><dd>4.8 / 5</dd></div>
+        </dl>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="palms">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="horizon"></div>
+        <div class="hero-tag">
+          <span class="tag-k">VI</span>
+          <span class="tag-meta">Rockstar Games<br/>Open world · Action</span>
+        </div>
+        <div class="sticker">-15%<small>launch week</small></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>PS5</span><i>✦</i><span>XBOX SERIES X|S</span><i>✦</i><span>PC · STEAM</span><i>✦</i><span>SWITCH 2</span><i>✦</i><span>INSTANT DELIVERY</span><i>✦</i><span>REGION-CHECKED KEYS</span><i>✦</i>
+        <span>PS5</span><i>✦</i><span>XBOX SERIES X|S</span><i>✦</i><span>PC · STEAM</span><i>✦</i><span>SWITCH 2</span><i>✦</i><span>INSTANT DELIVERY</span><i>✦</i><span>REGION-CHECKED KEYS</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- SHOP -->
+    <section class="shop" id="shop">
+      <div class="shop-head">
+        <h2 class="section-title">The shelf<span class="count" id="resultCount"></span></h2>
+        <div class="controls">
+          <label class="search">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input type="search" id="search" placeholder="Search titles, studios…" aria-label="Search games" />
+          </label>
+          <select id="sort" aria-label="Sort games">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low → high</option>
+            <option value="price-desc">Price: high → low</option>
+            <option value="rating">Top rated</option>
+            <option value="new">Newest</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter by platform">
+        <button class="chip active" data-platform="all">All platforms</button>
+        <button class="chip" data-platform="PS5">PS5</button>
+        <button class="chip" data-platform="Xbox">Xbox Series</button>
+        <button class="chip" data-platform="PC">PC</button>
+        <button class="chip" data-platform="Switch 2">Switch 2</button>
+      </div>
+      <div class="filters genres" role="group" aria-label="Filter by genre" id="genreFilters"></div>
+
+      <div class="grid" id="grid">
+        <!-- skeletons while JS boots -->
+        <div class="card skeleton"></div><div class="card skeleton"></div><div class="card skeleton"></div><div class="card skeleton"></div>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <p class="empty-big">Nothing on this shelf.</p>
+        <p>No games match those filters. Try another platform or clear your search.</p>
+        <button class="btn btn-ghost" id="clearFilters">Clear filters</button>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="how" id="how">
+      <h2 class="section-title">From cart to controller</h2>
+      <ol class="steps">
+        <li><span class="step-n">01</span><h3>Pick your platform</h3><p>Every key is locked to one store — PlayStation Store, Microsoft Store, Steam or Nintendo eShop. Choose before you add to cart.</p></li>
+        <li><span class="step-n">02</span><h3>Place the order</h3><p>We confirm stock and region by email, then send a secure payment link. No account needed.</p></li>
+        <li><span class="step-n">03</span><h3>Redeem &amp; play</h3><p>Your code lands in your inbox. Paste it into your console's store and the download starts.</p></li>
+      </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <h2 class="section-title">Questions</h2>
+      <details><summary>Are these keys official?</summary><p>Yes. Every code is bought from authorised distributors and region-checked before it's sent to you.</p></details>
+      <details><summary>Which region will my key work in?</summary><p>Keys are for the region you choose at checkout. If you're not sure, pick the country your console account was created in.</p></details>
+      <details><summary>Can I get a refund?</summary><p>Unredeemed keys can be refunded within 14 days. Once a code is revealed and redeemed it's yours for good.</p></details>
+      <details><summary>Do you sell physical copies?</summary><p>Not right now — SAVEPOINT is digital-only so there's nothing to ship and nothing to wait for.</p></details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-logo">SAVEPOINT</div>
+    <p>Digital game keys for people who'd rather be playing.</p>
+    <p class="fine">All game titles and trademarks belong to their respective owners. Cover tiles are original illustrations by SAVEPOINT.</p>
+  </footer>
+
+  <!-- PRODUCT MODAL -->
+  <dialog class="modal" id="productModal" aria-labelledby="pmTitle">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <div class="modal-body" id="productBody"></div>
+  </dialog>
+
+  <!-- CART DRAWER -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button class="modal-close" id="cartClose" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="drawer-view" id="cartView">
+      <ul class="cart-list" id="cartList"></ul>
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty-art" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="empty-big">Empty inventory.</p>
+        <p>Add a game from the shelf to get started.</p>
+      </div>
+      <div class="cart-foot" id="cartFoot">
+        <div class="row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+        <div class="row muted"><span>Service fee</span><span id="cartFee">$0.00</span></div>
+        <div class="row total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        <button class="btn btn-primary wide" id="toCheckout">Checkout</button>
+      </div>
+    </div>
+
+    <div class="drawer-view" id="checkoutView" hidden>
+      <button class="back" id="backToCart">← Back to cart</button>
+      <form name="order" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="orderForm" novalidate>
+        <input type="hidden" name="form-name" value="order" />
+        <input type="hidden" name="subject" value="New SAVEPOINT order (%{submissionId})" />
+        <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+
+        <label class="field">
+          <span>Full name</span>
+          <input type="text" name="name" autocomplete="name" required minlength="2" />
+          <em class="err">Tell us who the order is for.</em>
+        </label>
+        <label class="field">
+          <span>Email (keys are sent here)</span>
+          <input type="email" name="email" autocomplete="email" required />
+          <em class="err">We need a valid email to deliver your keys.</em>
+        </label>
+        <label class="field">
+          <span>Key region</span>
+          <select name="region" required>
+            <option value="">Choose a region…</option>
+            <option>United States</option>
+            <option>Europe</option>
+            <option>United Kingdom</option>
+            <option>Central Asia</option>
+            <option>Middle East</option>
+            <option>Asia-Pacific</option>
+            <option>Latin America</option>
+          </select>
+          <em class="err">Pick the region your console account uses.</em>
+        </label>
+        <label class="field">
+          <span>Notes (optional)</span>
+          <textarea name="notes" rows="2" placeholder="Gift message, preferred payment method…"></textarea>
+        </label>
+
+        <input type="hidden" name="items" id="orderItems" />
+        <input type="hidden" name="total" id="orderTotal" />
+
+        <div class="summary" id="orderSummary"></div>
+        <p class="form-error" id="formError" hidden>Something went wrong sending your order. Check your connection and try again.</p>
+        <button class="btn btn-primary wide" type="submit" id="placeOrder">Place order</button>
+        <p class="fine">You'll receive a payment link by email. Keys are released once payment clears.</p>
+      </form>
+    </div>
+
+    <div class="drawer-view" id="doneView" hidden>
+      <div class="done">
+        <div class="done-check" aria-hidden="true">
+          <svg viewBox="0 0 52 52"><path d="M14 27l8 8 16-18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="empty-big">Order received.</p>
+        <p id="doneMsg">Check your inbox for a payment link.</p>
+        <button class="btn btn-ghost wide" id="keepShopping">Keep shopping</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/games.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
